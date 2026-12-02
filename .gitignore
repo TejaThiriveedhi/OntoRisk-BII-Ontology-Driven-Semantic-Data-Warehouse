@@ -1,0 +1,51 @@
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+*api_key*
+*apikey*
+*secret*
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Database files (review before committing)
+*.db
+*.sqlite
+*.sqlite3
+
+# Credentials and authentication tokens
+credentials.json
+token.json
+token.pickle
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Additional credentials
+*.pem
+*.key
